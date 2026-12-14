@@ -5,8 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0326-power-of-three) |
+| [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0326-power-of-three) |
+| [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
