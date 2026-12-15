@@ -19,4 +19,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0551-student-attendance-record-i](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0551-student-attendance-record-i) |
+## Array
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
+## Hash Table
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
