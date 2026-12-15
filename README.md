@@ -15,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
+## String
+|  |
+| ------- |
+| [0551-student-attendance-record-i](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0551-student-attendance-record-i) |
 <!---LeetCode Topics End-->
