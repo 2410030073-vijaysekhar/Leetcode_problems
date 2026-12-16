@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
+| [0506-relative-ranks](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0506-relative-ranks) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,4 +36,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
+| [0506-relative-ranks](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0506-relative-ranks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
