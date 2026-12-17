@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0326-power-of-three](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0326-power-of-three) |
 | [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
+| [0062-unique-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0062-unique-paths) |
 ## Recursion
 |  |
 | ------- |
@@ -57,4 +58,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0052-n-queens-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0062-unique-paths) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
