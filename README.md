@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0506-relative-ranks) |
 | [0046-permutations](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0078-subsets) |
+| [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
 ## Hash Table
 |  |
 | ------- |
@@ -49,4 +50,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0078-subsets) |
+| [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
