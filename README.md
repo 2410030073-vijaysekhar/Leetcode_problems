@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0551-student-attendance-record-i](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0551-student-attendance-record-i) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Array
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0078-subsets) |
 | [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0104-maximum-depth-of-binary-tree) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
