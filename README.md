@@ -7,11 +7,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0326-power-of-three) |
 | [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0062-unique-paths) |
+| [0342-power-of-four](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
 | ------- |
 | [0326-power-of-three](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0326-power-of-three) |
 | [0002-add-two-numbers](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0002-add-two-numbers) |
+| [0342-power-of-four](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0342-power-of-four) |
 ## Linked List
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
 | [0078-subsets](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0078-subsets) |
+| [0342-power-of-four](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0342-power-of-four) |
 ## Sorting
 |  |
 | ------- |
