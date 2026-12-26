@@ -33,10 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0078-subsets) |
 | [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
+| [3842-toggle-light-bulbs](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -48,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0645-set-mismatch](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0645-set-mismatch) |
 | [0506-relative-ranks](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0506-relative-ranks) |
+| [3842-toggle-light-bulbs](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -154,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0319-bulb-switcher) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
