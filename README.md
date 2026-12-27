@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0062-unique-paths) |
 | [0342-power-of-four](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0342-power-of-four) |
 | [0319-bulb-switcher](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0551-student-attendance-record-i](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0551-student-attendance-record-i) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3894-traffic-signal-color) |
 ## Binary Search Tree
 |  |
 | ------- |
