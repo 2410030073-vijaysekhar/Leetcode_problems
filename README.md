@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0551-student-attendance-record-i) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3894-traffic-signal-color](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/3894-traffic-signal-color) |
+| [0257-binary-tree-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0257-binary-tree-paths) |
 ## Array
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0052-n-queens-ii) |
 | [0113-path-sum-ii](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0113-path-sum-ii) |
+| [0257-binary-tree-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0257-binary-tree-paths) |
 ## Algorithm X
 |  |
 | ------- |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0113-path-sum-ii) |
 | [0404-sum-of-left-leaves](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0404-sum-of-left-leaves) |
+| [0257-binary-tree-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0113-path-sum-ii) |
 | [0404-sum-of-left-leaves](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0404-sum-of-left-leaves) |
+| [0257-binary-tree-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0257-binary-tree-paths) |
 ## Binary Tree
 |  |
 | ------- |
@@ -141,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0113-path-sum-ii) |
 | [0404-sum-of-left-leaves](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0404-sum-of-left-leaves) |
+| [0257-binary-tree-paths](https://github.com/2410030073-vijaysekhar/Leetcode_problems/tree/master/0257-binary-tree-paths) |
 ## Breadth-First Search
 |  |
 | ------- |
